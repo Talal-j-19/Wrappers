@@ -9,9 +9,9 @@ load_dotenv()
 
 app = FastAPI(
     title="Grok 4.1 & Gemini 2.5 FastAPI Wrapper",
-    description="A wrapper for calling Grok 4.1 and Gemini 2.5 Flash from OpenRouter via FastAPI"
+    description="A wrapper for calling Grok 4.1 and Gemini 2.5 Flash from OpenRouter via FastAPI",
+    root_path="/open-router"
 )
-
 # Get API key from environment variable
 OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY")
 if not OPENROUTER_API_KEY:
